@@ -714,3 +714,23 @@ metafile = true
 file = "mods/zygypyfq.pw.toml"
 hash = "7e42ac090c238a17e761e49f04d9060c433a08eb4ba1f5bcc6aa605e670409e2"
 metafile = true
+
+[[files]]
+file = "shaderpacks/bliss.pw.toml"
+hash = "e06fca437cd55d9fed6ba3e7e3cd8249ed782c3120de00adf2dc6e61c6e69694"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "a0fb5a6fd2093dc4c715f106c9ff76af619cfcb3c552e643f229a258d709b8b7"
+metafile = true
+
+[[files]]
+file = "shaderpacks/makeup-ultra-fast.pw.toml"
+hash = "7d887189e80cc512f8f0066db594d72fc436dfe2010173a22434ed309cecdbbf"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon.pw.toml"
+hash = "11bf80314baefd71152da4c144b88bcfe9935caa9b5a40fc5042730b22eb1b6e"
+metafile = true
