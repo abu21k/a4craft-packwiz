@@ -116,6 +116,11 @@ hash = "497243e147672c64b88c59c78912944009f70437c5c8c904f06db14c5976a509"
 metafile = true
 
 [[files]]
+file = "mods/a4craft-carmot-compat.pw.toml"
+hash = "6f51a9b50e17e4621f6b561eb5a7a0f7f135f20757e474aa0dedd7864d08f452"
+metafile = true
+
+[[files]]
 file = "mods/aanobbmi.pw.toml"
 hash = "7388f31519fc8f4996aba31ef2f63a7bf199e483813dde2e9442964677ff6f47"
 metafile = true
@@ -358,6 +363,11 @@ metafile = true
 [[files]]
 file = "mods/ijszuemp.pw.toml"
 hash = "8a6a9821066171718adabe1c9412b279d8ea98b6aa529e2e7da7e7a408516eea"
+metafile = true
+
+[[files]]
+file = "mods/iskqcp6b.pw.toml"
+hash = "f62afc3c735a61489ad85800fd6747423863cd214f9046b8d485a63e9c2a3e8e"
 metafile = true
 
 [[files]]
@@ -638,6 +648,11 @@ metafile = true
 [[files]]
 file = "mods/xadc71gb.pw.toml"
 hash = "e8405a558888df65c1bcb6271dca8751ccdde807544577c22f54ff232575172c"
+metafile = true
+
+[[files]]
+file = "mods/xat8slp6.pw.toml"
+hash = "74c5f73c648c76dddd360baa288359d88a953e4c1ed4c5d9f2ad6a8355ef9102"
 metafile = true
 
 [[files]]

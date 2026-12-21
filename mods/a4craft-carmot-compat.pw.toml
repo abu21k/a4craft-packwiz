@@ -1,0 +1,8 @@
+name = "A4Craft Carmot Shield Compatibility"
+filename = "a4craft-carmot-compat-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/abu21k/a4craft-packwiz/releases/download/a4craft-carmot-compat-1.0.0/a4craft-carmot-compat-1.0.0.jar"
+hash-format = "sha512"
+hash = "c0eaa5474e63df31a68f538aa82fc348475f658b1f66a4094a94d1d9467b08d8a21bee1b8bc119a76281f26a9d5cf3ebf3463a3fe967633c03ec4875b87aed30"
