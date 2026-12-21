@@ -1,0 +1,12 @@
+name = "XpzGz7KD"
+filename = "elytratrims-fabric-4.9.8+26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XpzGz7KD/versions/CaO0tG9H/elytratrims-fabric-4.9.8%2B26.1.2.jar"
+hash-format = "sha512"
+hash = "5e4b70f7f9e4f6d5e0843998532ac3f3e04446e3cc1abbeb6bbdc94ba00c5d6b9097eca5ffaf042f57aad416ff1c45130e7889f3a3bed991caa08bd1023bbfb7"
+
+[update.modrinth]
+mod-id = "XpzGz7KD"
+version = "CaO0tG9H"

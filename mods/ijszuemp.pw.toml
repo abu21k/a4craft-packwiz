@@ -1,0 +1,12 @@
+name = "ijSzUEmp"
+filename = "ardas-sculks-1.0.1-mc26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ijSzUEmp/versions/Z5vfj7Yd/ardas-sculks-1.0.1-mc26.1.2.jar"
+hash-format = "sha512"
+hash = "36c391910dcdbb77d8f7b5c8547dce57348f98bca89a3231f1ecc4009a3c61e39a43d4009718c4b38de3d5a77278d06136dd6823d787f303a9e43f0767861beb"
+
+[update.modrinth]
+mod-id = "ijSzUEmp"
+version = "Z5vfj7Yd"

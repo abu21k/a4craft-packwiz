@@ -1,0 +1,12 @@
+name = "DT56YDir"
+filename = "universalenchants-v26.1.3-mc26.1.x+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DT56YDir/versions/5mOqjnkG/universalenchants-v26.1.3-mc26.1.x%2Bfabric.jar"
+hash-format = "sha512"
+hash = "6194769dcc7ade2ad7f645e2f0d2ccffe166eee8ba07f27b98cff6e623dc3857d00dc98a0e8f76ad102f7a9caa2f0d84fd243dcd47e1846aedc8aa496a39ca1f"
+
+[update.modrinth]
+mod-id = "DT56YDir"
+version = "5mOqjnkG"

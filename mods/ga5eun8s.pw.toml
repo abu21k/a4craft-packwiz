@@ -1,0 +1,12 @@
+name = "gA5euN8S"
+filename = "easyshulkerboxes-v26.1.8-mc26.1.x+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gA5euN8S/versions/OihQQNlB/easyshulkerboxes-v26.1.8-mc26.1.x%2Bfabric.jar"
+hash-format = "sha512"
+hash = "6765085f891cb6dcac4eafe7ff9cf35b4385763da3f04a430a53064fb9c459eef9d1410625ee77f389f1d4b97bd21bf2c5e09dac3197b42abfddb99d5e1f0428"
+
+[update.modrinth]
+mod-id = "gA5euN8S"
+version = "OihQQNlB"

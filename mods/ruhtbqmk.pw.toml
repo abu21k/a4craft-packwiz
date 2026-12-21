@@ -1,0 +1,12 @@
+name = "rUHtbqmk"
+filename = "dangerous_frontiers-1.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rUHtbqmk/versions/ZRJUwrSD/dangerous_frontiers-1.3.0.jar"
+hash-format = "sha512"
+hash = "2112be924ad983b18c650db44e2ce3165f42988764087bb71a4af221a502d5b197355f4f40316c887f955968c2e5e0b4ab1c36bc63ba8ad4692b659a2a6ee38d"
+
+[update.modrinth]
+mod-id = "rUHtbqmk"
+version = "ZRJUwrSD"

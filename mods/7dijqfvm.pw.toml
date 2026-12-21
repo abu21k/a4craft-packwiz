@@ -1,0 +1,12 @@
+name = "7diJQfvM"
+filename = "DeleteWorldsToTrash-v26.1.2-mc26.1.x-Fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/7diJQfvM/versions/UXjZDPHq/DeleteWorldsToTrash-v26.1.2-mc26.1.x-Fabric.jar"
+hash-format = "sha512"
+hash = "fbfb9824c34a42ed33b4f64aafe9d73bbe4b3dc93a4c796700af4adc461a115fae17145d6f85544c49c357221e3fb7147467bdcce140638835f08ad455e4248f"
+
+[update.modrinth]
+mod-id = "7diJQfvM"
+version = "UXjZDPHq"

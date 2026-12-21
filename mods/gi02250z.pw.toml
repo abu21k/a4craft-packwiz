@@ -1,0 +1,12 @@
+name = "Gi02250Z"
+filename = "almanac-fabric-26.1.2-1.26.11.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/Gi02250Z/versions/uqqgYqv1/almanac-fabric-26.1.2-1.26.11.1.jar"
+hash-format = "sha512"
+hash = "330010adeb4082409f3116fa67c64f48fce153927bc41f999d05cdc9e49e96c6de77c685070f8c7fdae8d3627d4151f3b21f63926ac838ab3e535946fa41aedf"
+
+[update.modrinth]
+mod-id = "Gi02250Z"
+version = "uqqgYqv1"

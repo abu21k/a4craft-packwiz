@@ -1,0 +1,12 @@
+name = "A4Craft"
+version = "26.1.2-rc.03"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "e127f98d48d9b4af1d517156274a8f63e3bc0d1596ea004e15c5199ce0c178d1"
+
+[versions]
+minecraft = "26.1.2"
+fabric = "0.20.1"

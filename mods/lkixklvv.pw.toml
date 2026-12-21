@@ -1,0 +1,12 @@
+name = "lKiXKLvv"
+filename = "lod-server-support-fabric-0.21.1+26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lKiXKLvv/versions/sbQYbFi9/lod-server-support-fabric-0.21.1%2B26.1.2.jar"
+hash-format = "sha512"
+hash = "81d40c5660ff3cd3604ba448682871de319adfd6072e0c8d78f9d0d78c3f669aa3b38111aca9f7d8f015ee2c7410cbad9d9a0f40422ca422a308240904c90e9a"
+
+[update.modrinth]
+mod-id = "lKiXKLvv"
+version = "sbQYbFi9"

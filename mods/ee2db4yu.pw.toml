@@ -1,0 +1,12 @@
+name = "eE2Db4YU"
+filename = "immersive_armors-1.8.3+26.1.2-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eE2Db4YU/versions/okJW9XuC/immersive_armors-1.8.3%2B26.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "18d1378ba50282d183e8a9a49a68b6680a58a3168a76414913ed7dee3534aa1f45b186368622aeccd0fa696fcc7bcb4f0eada31b1e5e99196a0255cc723b5eef"
+
+[update.modrinth]
+mod-id = "eE2Db4YU"
+version = "okJW9XuC"

@@ -1,0 +1,12 @@
+name = "jhl28YkY"
+filename = "alloy-forgery-fabric-3.1.1+26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jhl28YkY/versions/7bsTNh92/alloy-forgery-fabric-3.1.1%2B26.1.2.jar"
+hash-format = "sha512"
+hash = "2d5185d542837c5d6e8607ba11ff9dfb6c42813a7a1755c9e2692b9c66c701937dde713c4e47768582251fbc736783f7b3199cd6e99640bccdd2643fa6c23885"
+
+[update.modrinth]
+mod-id = "jhl28YkY"
+version = "7bsTNh92"

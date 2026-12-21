@@ -1,0 +1,12 @@
+name = "hvaVU41U"
+filename = "aerialhell-0.7.9_fabric26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hvaVU41U/versions/lyFl3kCW/aerialhell-0.7.9_fabric26.1.2.jar"
+hash-format = "sha512"
+hash = "41489db58366d39fe4a3a310b725cd03333445e0bde49fafe3d9d773572974b4f4ad2c3cfce9f355a158565ebf1eece1ff9f5d76b82943b2c9d4949aac4b1d45"
+
+[update.modrinth]
+mod-id = "hvaVU41U"
+version = "lyFl3kCW"

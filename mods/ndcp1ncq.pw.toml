@@ -1,0 +1,12 @@
+name = "ndCP1ncq"
+filename = "nice-keep-inventory-3.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ndCP1ncq/versions/vMAqO4PP/nice-keep-inventory-3.2.jar"
+hash-format = "sha512"
+hash = "7e92bfa3b219df9af3f2117172e751736c6fb463d06fad10fb806e28493383cff5e5648ed23acde62bdc5a31fa9932fb76cd49cae3382dcedd0327f2d2879b51"
+
+[update.modrinth]
+mod-id = "ndCP1ncq"
+version = "vMAqO4PP"

@@ -1,0 +1,12 @@
+name = "yEsoyNev"
+filename = "chronodawn-0.17.1+26.1.2-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yEsoyNev/versions/Mi1oBJxD/chronodawn-0.17.1%2B26.1.2-fabric.jar"
+hash-format = "sha512"
+hash = "8c9048e0cffbd9ebf4d40bb4d15c1defd082f252283e9f6ce8cbd559235ab4d03ed94892812cdfbc2a4ce788552c864e8c199c30485bfaf925ef46057336c649"
+
+[update.modrinth]
+mod-id = "yEsoyNev"
+version = "Mi1oBJxD"

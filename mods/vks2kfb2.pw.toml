@@ -1,0 +1,12 @@
+name = "vks2kfb2"
+filename = "giant_christmas_tree-1.0.0-fabric-26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vks2kfb2/versions/1pwt8Pdf/giant_christmas_tree-1.0.0-fabric-26.1.2.jar"
+hash-format = "sha512"
+hash = "41d6ee0e1b57f76a712c1f8ef52f75830cbf54b7e63fdffa40c6b8221ec3d17f8330c4c3d2eac5500c4e4542c7fe540c2315ec7851f47044b2e8041d0c2ab71b"
+
+[update.modrinth]
+mod-id = "vks2kfb2"
+version = "1pwt8Pdf"

@@ -1,0 +1,12 @@
+name = "Dfu00ggU"
+filename = "YungsBetterCaves-26.1.2-Fabric-4.1.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/Dfu00ggU/versions/cYFpkM4Q/YungsBetterCaves-26.1.2-Fabric-4.1.0.jar"
+hash-format = "sha512"
+hash = "e62cdf293395cc6062ba0b99a678aecf78d656d5649b45aa1a5d203f870c68158235e5a447ee6816580504412b5b548d0765a44d241f2dfa84db87c8975ad3e9"
+
+[update.modrinth]
+mod-id = "Dfu00ggU"
+version = "cYFpkM4Q"

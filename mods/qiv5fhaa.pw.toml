@@ -1,0 +1,12 @@
+name = "qIv5FhAA"
+filename = "horseman-fabric-26.1.1-1.7.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qIv5FhAA/versions/EU30CmDt/horseman-fabric-26.1.1-1.7.4.jar"
+hash-format = "sha512"
+hash = "a0a6234a662ebd697332ef6817b679c9b8175ffe08b69336f20f36eee72a908c9fac27d03d5a5b412d0cd0e7cda83f58dff6d26a31f99f5b61e233d02b8d4dd3"
+
+[update.modrinth]
+mod-id = "qIv5FhAA"
+version = "EU30CmDt"

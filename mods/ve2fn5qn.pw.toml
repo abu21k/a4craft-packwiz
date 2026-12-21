@@ -1,0 +1,12 @@
+name = "vE2FN5qn"
+filename = "letmedespawn-fabric-26.1.2-1.26.11.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/vE2FN5qn/versions/cC5Korbb/letmedespawn-fabric-26.1.2-1.26.11.1.jar"
+hash-format = "sha512"
+hash = "a87b5b6ef4a1e9ab7da50794ae328bb29af1f09751ea1aaf8517424e4e6621a23859c97314cac2792645ba6af369a9c4a8d5183f26b7fa3545196818d2152cfa"
+
+[update.modrinth]
+mod-id = "vE2FN5qn"
+version = "cC5Korbb"

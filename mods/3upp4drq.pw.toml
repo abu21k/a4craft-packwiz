@@ -1,0 +1,12 @@
+name = "3UPp4drQ"
+filename = "RainbowChristmas-1.1.0+26.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3UPp4drQ/versions/u0Fbbfee/RainbowChristmas-1.1.0%2B26.1.jar"
+hash-format = "sha512"
+hash = "39dfd823080dfb37d9c14bf844591a0d5566c67df00db21a60d567eec924a82ef630673b6bd0a4d0e9c910da44ed9e2e8201c10d40cc13d4fec487fbf3cb30be"
+
+[update.modrinth]
+mod-id = "3UPp4drQ"
+version = "u0Fbbfee"

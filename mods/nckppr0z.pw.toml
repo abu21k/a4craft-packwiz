@@ -1,0 +1,12 @@
+name = "NCKpPR0Z"
+filename = "Ecologics-NeoFab-26.1.2-2.5.10.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NCKpPR0Z/versions/jhxPJeqI/Ecologics-NeoFab-26.1.2-2.5.10.jar"
+hash-format = "sha512"
+hash = "54bc11206c90d9b348aa5b953dc751f960d2a4cba71fc2372b28b4612a97b96263e2e7da084880e901e6abc36d6e247fc305fd7c336f3def5a28c654635f818c"
+
+[update.modrinth]
+mod-id = "NCKpPR0Z"
+version = "jhxPJeqI"

@@ -1,0 +1,12 @@
+name = "dWMHBEAQ"
+filename = "elytratrails-1.5.1-26.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/dWMHBEAQ/versions/5we4VeeY/elytratrails-1.5.1-26.1.jar"
+hash-format = "sha512"
+hash = "db6169578428f05c8bf11a3ade781a5fa35221c0955646cadf9f63e7b36c1f42dd8f68df1eb812f8cd506ff6fe2c1ee9549103976b96998f6963107043d3b32e"
+
+[update.modrinth]
+mod-id = "dWMHBEAQ"
+version = "5we4VeeY"

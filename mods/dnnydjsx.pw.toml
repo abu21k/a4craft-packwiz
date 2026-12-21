@@ -1,0 +1,12 @@
+name = "DnNYdJsx"
+filename = "chatanimation-fabric-1.3.6+mc26.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/DnNYdJsx/versions/bdetJjLK/chatanimation-fabric-1.3.6%2Bmc26.1.jar"
+hash-format = "sha512"
+hash = "3193822a0cc0d182873de431ee8acb8d374741921a00904b9500293b4c2566b92b66e818537625ac8a0fe62b08afa12cdf1a6f8426ced143d761f1fbde781ac9"
+
+[update.modrinth]
+mod-id = "DnNYdJsx"
+version = "bdetJjLK"

@@ -1,0 +1,12 @@
+name = "kexckXV1"
+filename = "DayCount-1.6.2-Fabric-mc26.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/kexckXV1/versions/ewvDsm5x/DayCount-1.6.2-Fabric-mc26.1.jar"
+hash-format = "sha512"
+hash = "aa3192f270275a4fc92283d6728d823ebdd8f3a81c478d044d87c51f08f42ccf0bcf99db52b6852dbe935b76d6d8a5c45fcc52bd52ebae0f31d1133cda05a12d"
+
+[update.modrinth]
+mod-id = "kexckXV1"
+version = "ewvDsm5x"
