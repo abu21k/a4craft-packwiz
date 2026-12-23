@@ -1,11 +1,11 @@
 name = "A4Craft"
-version = "26.1.2-accessories.1"
+version = "26.1.2-waystones.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "f7d3eb4ec1f5c437e4c1d614e66db5a2b139b91f9682f17ed06947ab89326ca9"
+hash = "a5f2368695ba46ec8d690300c0965c0bb98ed6eb2dba86a2beb4ede6257e3860"
 
 [versions]
 minecraft = "26.1.2"

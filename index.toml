@@ -161,6 +161,11 @@ hash = "bf34b24eb3578799e00b55aa2e00f2da7975dc6329351eba7aa1fd69ff2adb1e"
 metafile = true
 
 [[files]]
+file = "mods/bi4icmsw.pw.toml"
+hash = "5ba16dc481a8dc051170de5547ae3bb68df1ab3d2999b130b837808fc0dc4f21"
+metafile = true
+
+[[files]]
 file = "mods/bvzzftc1.pw.toml"
 hash = "15d91ab4b7186de2ced94b5192e574f92897ee96dc5da3b78350d4ae2e926136"
 metafile = true
@@ -411,8 +416,18 @@ hash = "62d2d747075a56667b189aa842e3154e5d22c55a8da055716ad5a80a0f0ef7ef"
 metafile = true
 
 [[files]]
+file = "mods/lopkhb2a.pw.toml"
+hash = "a9a7f473867335ceec8a2c069d23745b20d6ee22a1df2157a4edeb86fe0b13a5"
+metafile = true
+
+[[files]]
 file = "mods/lwdhr9je.pw.toml"
 hash = "de84fc34337dbb923340b299ec26b97650a262472e40fa225fbaf4aa409fb864"
+metafile = true
+
+[[files]]
+file = "mods/mbakmtvl.pw.toml"
+hash = "15aa4812f4c676d87e5ec933d53f9f08f5d6c8830e33726e6a82da9237dc1f68"
 metafile = true
 
 [[files]]
