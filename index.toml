@@ -676,6 +676,11 @@ hash = "aa2fd294fa57b7ff5d5ccc2110884ef90260790ca8425ff68152ed3aa69feaa1"
 metafile = true
 
 [[files]]
+file = "mods/xgdtzczs.pw.toml"
+hash = "50e76ee1450dcc157932d6030c92e140c176ba8a77c689e9b1693788286420c5"
+metafile = true
+
+[[files]]
 file = "mods/xnlo7sbv.pw.toml"
 hash = "848921a40f7490268e2c9eac8f7b7f4cfa7ebea1b356661313de56f961fd6769"
 metafile = true
@@ -713,6 +718,11 @@ metafile = true
 [[files]]
 file = "mods/yl57xq9u.pw.toml"
 hash = "7972dbce14c77bbd613d2c81413fd28485a659fec12f1352efd25f032d8a1dad"
+metafile = true
+
+[[files]]
+file = "mods/yn9u3ypm.pw.toml"
+hash = "a846e00e8291cce733ffb13deb4460e6227e6230fe401f5fb93cab155ae41a4d"
 metafile = true
 
 [[files]]
