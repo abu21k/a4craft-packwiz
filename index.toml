@@ -591,6 +591,11 @@ hash = "e2bc48bf57147f5a31d412ec422350b59aea299e47f8b59dd417d6310c7cd751"
 metafile = true
 
 [[files]]
+file = "mods/tb7kcxsw.pw.toml"
+hash = "8036ef62204b7fa82713009f82e0fdff132d2a2a7c9b98f5d45234d6eeb91d48"
+metafile = true
+
+[[files]]
 file = "mods/tif5qwzy.pw.toml"
 hash = "849f2f6e1f3fed9573706801b883efdcb6f9e5e858bd6a9f07a27a7d8a23f94d"
 metafile = true

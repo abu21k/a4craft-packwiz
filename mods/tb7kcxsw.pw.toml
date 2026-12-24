@@ -1,0 +1,12 @@
+name = "Extended Block Shapes"
+filename = "extshape-fabric-3.2.1+mc26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tb7kCxSW/versions/5fbejCRR/extshape-fabric-3.2.1%2Bmc26.1.2.jar"
+hash-format = "sha512"
+hash = "57a94b67cde4eab61f014143d988b85c05c6d2ea441e8ed606eb395e6b40a1a26024c0c7e554b07c2c91d5a065262db7aa972132bc18fa22e6b0836e62d6a690"
+
+[update.modrinth]
+mod-id = "tb7kCxSW"
+version = "5fbejCRR"
