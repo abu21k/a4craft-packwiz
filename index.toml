@@ -391,6 +391,11 @@ hash = "53a2436a01adca19690c5ca7a15b47a60fea8d27b741480b54acee14c4e0f369"
 metafile = true
 
 [[files]]
+file = "mods/jyjzs6ek.pw.toml"
+hash = "8216d38ccca3c884a3c17a8d69504fcd1711148ae84e1846937d80656ac65f68"
+metafile = true
+
+[[files]]
 file = "mods/kexckxv1.pw.toml"
 hash = "82072a58999adbf8aa045fc01e3244f6ba9d94183f561ec4596f1c7f3e938d6a"
 metafile = true
