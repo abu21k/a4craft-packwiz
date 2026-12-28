@@ -261,6 +261,11 @@ hash = "de0879337fc9aa814c8fad84b36ac448427f98083a7f0eed824d1327c43014eb"
 metafile = true
 
 [[files]]
+file = "mods/eltpo5cn.pw.toml"
+hash = "7a0691881a62150cbbfe9091aeefc13b9e45c7c79f7588dddbd635a1d203a019"
+metafile = true
+
+[[files]]
 file = "mods/esafcjcv.pw.toml"
 hash = "ad2c1251df59d1dc3ac709603ede952560a20d1fde3dcadb75ecefd128d1f6d6"
 metafile = true
