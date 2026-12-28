@@ -1,11 +1,11 @@
 name = "A4Craft"
-version = "26.1.2-lootr.1"
+version = "26.1.2-dungeons.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3ed4df005da40e898e518c433a25178007d028d55ff1bfb74c0b8e8410afd6dd"
+hash = "fd85608116e27dee566d64d60c6e73ecc3ea2ea96f3cdefff4bd159490fabf21"
 
 [versions]
 minecraft = "26.1.2"

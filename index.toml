@@ -281,6 +281,11 @@ hash = "67ca517670fa3a1ee033400cd9d2ea79d05bd7f729d25e0aba01719def70c218"
 metafile = true
 
 [[files]]
+file = "mods/f4d4e9de.pw.toml"
+hash = "4db1d01998d246b2d977b2c8d136fc5f9a6199f75280f4170150c640006d0d4b"
+metafile = true
+
+[[files]]
 file = "mods/falzjamp.pw.toml"
 hash = "b8a10cf111946590510838c8f2aade119862cb2e12d30d7ef968b7f96537cd09"
 metafile = true
@@ -441,6 +446,11 @@ hash = "15aa4812f4c676d87e5ec933d53f9f08f5d6c8830e33726e6a82da9237dc1f68"
 metafile = true
 
 [[files]]
+file = "mods/mfpvbnge.pw.toml"
+hash = "48f28e46b77c14bd6d7ffb42d40cc8f0aa9b53ac28c4f8a7b9f067fbf041e5ab"
+metafile = true
+
+[[files]]
 file = "mods/mogut4gm.pw.toml"
 hash = "c77fbe7aa132a4eb66e2bb425277bf35804b3dabb9e95f9a02e018ee07949ba7"
 metafile = true
@@ -593,6 +603,11 @@ metafile = true
 [[files]]
 file = "mods/ruhtbqmk.pw.toml"
 hash = "b2d9e1e2d3f9d0c56a00e192ffae09ea8950d45f7149621b455eca4c9e326453"
+metafile = true
+
+[[files]]
+file = "mods/t0yt91nl.pw.toml"
+hash = "c04c3a4830b6c7c15ca2d6ef3c50c5ba9858d575c4b944071cfa04c6ba97b589"
 metafile = true
 
 [[files]]
