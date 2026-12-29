@@ -1,0 +1,12 @@
+name = "Flan"
+filename = "flan-26.1.2-1.12.8-fabric.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/Si383TIH/versions/2Bv82VYI/flan-26.1.2-1.12.8-fabric.jar"
+hash-format = "sha512"
+hash = "aca1237c859eb9146c77f9001b45a90ffdefe412fd981813c0115c64e31b483272d3131e15b8b7701a0247348b5e8d66f6e2793f0042a670b931950289eeab10"
+
+[update.modrinth]
+mod-id = "Si383TIH"
+version = "2Bv82VYI"

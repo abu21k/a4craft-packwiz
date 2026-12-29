@@ -611,6 +611,11 @@ hash = "b2d9e1e2d3f9d0c56a00e192ffae09ea8950d45f7149621b455eca4c9e326453"
 metafile = true
 
 [[files]]
+file = "mods/si383tih.pw.toml"
+hash = "207e8dc550d265e369ec4f6f4b49fca5fcff6f7ee9341b668ba7b58859498a93"
+metafile = true
+
+[[files]]
 file = "mods/t0yt91nl.pw.toml"
 hash = "c04c3a4830b6c7c15ca2d6ef3c50c5ba9858d575c4b944071cfa04c6ba97b589"
 metafile = true

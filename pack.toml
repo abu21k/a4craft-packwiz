@@ -1,11 +1,11 @@
 name = "A4Craft"
-version = "26.1.2-aerialhell-client.1"
+version = "26.1.2-flan.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "b0910b2db17974433fb7d300d4e5ba1378267a1e2d68e555234bb084f4574685"
+hash = "d2a769e8969e26cc0350cb4591099cbbc1f5f9c3884a5b3a660d4e0f7c0ca6cd"
 
 [versions]
 minecraft = "26.1.2"
