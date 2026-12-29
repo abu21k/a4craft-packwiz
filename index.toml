@@ -116,6 +116,11 @@ hash = "497243e147672c64b88c59c78912944009f70437c5c8c904f06db14c5976a509"
 metafile = true
 
 [[files]]
+file = "mods/a4craft-aerialhell-compat.pw.toml"
+hash = "9e78db95e89a66d30083adb69262d941d34a4014c88d7826a5b84736ecf23d93"
+metafile = true
+
+[[files]]
 file = "mods/a4craft-carmot-compat.pw.toml"
 hash = "6f51a9b50e17e4621f6b561eb5a7a0f7f135f20757e474aa0dedd7864d08f452"
 metafile = true

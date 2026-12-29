@@ -1,11 +1,11 @@
 name = "A4Craft"
-version = "26.1.2-dungeons.1"
+version = "26.1.2-aerialhell-client.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "fd85608116e27dee566d64d60c6e73ecc3ea2ea96f3cdefff4bd159490fabf21"
+hash = "b0910b2db17974433fb7d300d4e5ba1378267a1e2d68e555234bb084f4574685"
 
 [versions]
 minecraft = "26.1.2"

@@ -1,0 +1,8 @@
+name = "A4Craft Aerial Hell compatibility"
+filename = "a4craft-aerialhell-compat-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://github.com/abu21k/a4craft-packwiz/releases/download/a4craft-aerialhell-compat-1.0.0/a4craft-aerialhell-compat-1.0.0.jar"
+hash-format = "sha512"
+hash = "21b6009cd886907b0e3652ebe77e09d3c05a72e3c719271070e05d1c880a69b41c6383ba8aa85f8465ccc509e9beb5d55d04d977de00275a2c383fad5e3f9df5"
