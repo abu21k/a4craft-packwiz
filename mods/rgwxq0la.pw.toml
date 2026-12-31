@@ -1,0 +1,12 @@
+name = "Dawn of Time"
+filename = "Dawn Of Time-fabric-26.1.2-0.10.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RgWXq0La/versions/USQ0tmbZ/Dawn%20Of%20Time-fabric-26.1.2-0.10.0.jar"
+hash-format = "sha512"
+hash = "be9b29a2a52993fa8478e490ae6bf3a708ad60ce02b43c42bb048a10c2c46bd06b4d9a1362011f0c12149b19637fcbe50341fea1649b2b01d8baf4822bda6c8d"
+
+[update.modrinth]
+mod-id = "RgWXq0La"
+version = "USQ0tmbZ"

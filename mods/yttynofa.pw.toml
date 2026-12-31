@@ -1,0 +1,12 @@
+name = "Cultural Delights"
+filename = "culturaldelights-26.1.2-0.19.8.5-refabricated.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YttyNOFA/versions/Ltmimis8/culturaldelights-26.1.2-0.19.8.5-refabricated.jar"
+hash-format = "sha512"
+hash = "7feb27d71638c55f5bdd392184166311ad11aff99a3f523076157f20acaa9b31a04c25f6db8e9414f324e71239fba8bac1398ab73a134c17865e90b61ac4791a"
+
+[update.modrinth]
+mod-id = "YttyNOFA"
+version = "Ltmimis8"

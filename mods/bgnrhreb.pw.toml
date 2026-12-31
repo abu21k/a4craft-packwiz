@@ -1,0 +1,12 @@
+name = "BCLib"
+filename = "bclib-26.101.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BgNRHReB/versions/ZacNApqF/bclib-26.101.7.jar"
+hash-format = "sha512"
+hash = "7b323d176f6c322f50229e36fd28dc78da87243a27f8f894b8529bc3d0fd37e88745b5d994a711a61a0088b231362c7b23affa1239721f4448c8a75b34f7b1ec"
+
+[update.modrinth]
+mod-id = "BgNRHReB"
+version = "ZacNApqF"

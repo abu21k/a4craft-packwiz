@@ -161,6 +161,11 @@ hash = "fab8cd24801199409992ec2a139d0a45f0a6235379e30eb964b9ce5209ee265a"
 metafile = true
 
 [[files]]
+file = "mods/bgnrhreb.pw.toml"
+hash = "43938ebb655345ab9bfe7ab99cc7cfd363a8b241c6b91bf6ac118b31e00b393c"
+metafile = true
+
+[[files]]
 file = "mods/bh37bmuy.pw.toml"
 hash = "bf34b24eb3578799e00b55aa2e00f2da7975dc6329351eba7aa1fd69ff2adb1e"
 metafile = true
@@ -296,6 +301,11 @@ hash = "b8a10cf111946590510838c8f2aade119862cb2e12d30d7ef968b7f96537cd09"
 metafile = true
 
 [[files]]
+file = "mods/fantasy-mcendgame.pw.toml"
+hash = "8ba2ed4ddf600d865bd695c5e2f11ce5e5a7cf3b711be03d3b27d0584ff23f79"
+metafile = true
+
+[[files]]
 file = "mods/fm515jnw.pw.toml"
 hash = "38d39edb8803b8c097bb7b4895ff38dac83b001cc7f83d49637027fe738880aa"
 metafile = true
@@ -343,6 +353,11 @@ metafile = true
 [[files]]
 file = "mods/gwfnd2zx.pw.toml"
 hash = "4646370931863b170ce3b9bca9ecb0d16a6f81004f2df415bef51dd1778545d9"
+metafile = true
+
+[[files]]
+file = "mods/gzp8ofn3.pw.toml"
+hash = "01797ee92b8a3bce27edc964c584df22250d8b02beb9b0ffc0c39e82c5f92a40"
 metafile = true
 
 [[files]]
@@ -446,6 +461,11 @@ hash = "de84fc34337dbb923340b299ec26b97650a262472e40fa225fbaf4aa409fb864"
 metafile = true
 
 [[files]]
+file = "mods/m1953qlq.pw.toml"
+hash = "760657e10dbb6df64f56ad61ec4413216251e1a41c04b5e5fee696abfa8c124b"
+metafile = true
+
+[[files]]
 file = "mods/mbakmtvl.pw.toml"
 hash = "15aa4812f4c676d87e5ec933d53f9f08f5d6c8830e33726e6a82da9237dc1f68"
 metafile = true
@@ -463,6 +483,11 @@ metafile = true
 [[files]]
 file = "mods/mpcx6s5c.pw.toml"
 hash = "f95071eca7decd36e209161eade7e65bc15eea47a1c5b526a64e72c6c5f6c054"
+metafile = true
+
+[[files]]
+file = "mods/mpzvlzy5.pw.toml"
+hash = "86a3b973fad405f08a0d81ba6b76bb64b6b4b688a5543075a35ebde10262aef0"
 metafile = true
 
 [[files]]
@@ -541,6 +566,11 @@ hash = "6a63e37171b42d4c6a6d4e07680fa09e256cf3dab5272fdca67028a336ef76ca"
 metafile = true
 
 [[files]]
+file = "mods/p19vrgc2.pw.toml"
+hash = "eb458f3337fbb7f7cae0e4def41025c9b2624f28b2cab8845bd9fa1aa9564117"
+metafile = true
+
+[[files]]
 file = "mods/p7dr8msh.pw.toml"
 hash = "bf61c8d9129534f22c0cf7b0da3a0090d92f2910000e2f22069124bbefca412e"
 metafile = true
@@ -591,8 +621,18 @@ hash = "e42d2082c4f46cb85429a08e473990d05244dc3d5e4c1fe74c9ae670aae6e545"
 metafile = true
 
 [[files]]
+file = "mods/rgwxq0la.pw.toml"
+hash = "268317f1b1a26a2d973c1d6a5db3d3f01bdd3fe1576c6e6f5c939624a25699c4"
+metafile = true
+
+[[files]]
 file = "mods/ri0hvycd.pw.toml"
 hash = "5db2ecc5b83220b11b9376971bea7be8d5db0f7b1a78c483e24e1d07f1116be4"
+metafile = true
+
+[[files]]
+file = "mods/rin8rdvs.pw.toml"
+hash = "b779f0ccc9c147c7e322211b8a2e52e9df1dcf232e7abdc6d06b3162f9e854c9"
 metafile = true
 
 [[files]]
@@ -671,6 +711,11 @@ hash = "327954310091fae82214383566a2074d2930b2cd887ee74dfaaf91d547ba3fa5"
 metafile = true
 
 [[files]]
+file = "mods/vegtijiy.pw.toml"
+hash = "b0252267319e0cb8286129fc48a33795e280a32c32d28843b9190561e7d711ac"
+metafile = true
+
+[[files]]
 file = "mods/vks2kfb2.pw.toml"
 hash = "f7008bb15a2bf4c57df120cdfc4d4ac56546036a658eacbd012556ba59e684d8"
 metafile = true
@@ -746,6 +791,11 @@ hash = "dca11c7b74231aa647672c405f6a951f4c7b41ec5f59fec3e7aa4c77ddc109f0"
 metafile = true
 
 [[files]]
+file = "mods/yjtknlkw.pw.toml"
+hash = "63538b1be97567a080c67d41f0f42253874e0696bfbd6d317a7ab7c518fd6eec"
+metafile = true
+
+[[files]]
 file = "mods/yjvkidnm.pw.toml"
 hash = "76cd8e0e2e5ce4a1c761b26a23d425ab2ee68d1c523078e05ac772653149997a"
 metafile = true
@@ -766,6 +816,11 @@ hash = "a846e00e8291cce733ffb13deb4460e6227e6230fe401f5fb93cab155ae41a4d"
 metafile = true
 
 [[files]]
+file = "mods/yttynofa.pw.toml"
+hash = "922f23b194117a3481036222c3a244c5912a15a5565ff6c05e76a46819d8e599"
+metafile = true
+
+[[files]]
 file = "mods/z2mxhnxp.pw.toml"
 hash = "0dbfd48031cdeff88a771582ab2225e8dcf0b15265c81dfd71bc8a73ccb1c88b"
 metafile = true
@@ -773,6 +828,16 @@ metafile = true
 [[files]]
 file = "mods/z9ve58ih.pw.toml"
 hash = "693b63c68fc93efa0cbb80d882a095c376c21dca8fb8872c923bc160aa50ac66"
+metafile = true
+
+[[files]]
+file = "mods/zch7omyg.pw.toml"
+hash = "b2fd9def7e554ecb62cde9c434a43f925e952952792560c01d622a7fbf93221b"
+metafile = true
+
+[[files]]
+file = "mods/zlbhdixu.pw.toml"
+hash = "4fb416101601c8a31e47d8914528d5f8bd631575a7ffd759ee41494cde07b715"
 metafile = true
 
 [[files]]

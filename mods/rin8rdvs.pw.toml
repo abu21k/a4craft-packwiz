@@ -1,0 +1,12 @@
+name = "World Weaver"
+filename = "worldweaver-26.101.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RiN8rDVs/versions/cZbcxuae/worldweaver-26.101.7.jar"
+hash-format = "sha512"
+hash = "951dcd0dd587f4682d601ff8a848e53af4770a3a4d9cc8c1a820f3f56161027d101138d64e2e5159f4423ce0a86d578f0b9bccbea9bb0cafd12f1d2bc0fb79fd"
+
+[update.modrinth]
+mod-id = "RiN8rDVs"
+version = "cZbcxuae"

@@ -1,0 +1,12 @@
+name = "MCEndgame"
+filename = "MCEndgame-1.6.0+26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yJtKNlKW/versions/b2ZfopJP/MCEndgame-1.6.0%2B26.1.2.jar"
+hash-format = "sha512"
+hash = "d329781071cce68bf6960778d1d669918279a1277cfb031f12579132457082ed4ebb9938da8c7b09c9b5494b43e210c2db35c1ef0304d4c0cba88aa87759dbad"
+
+[update.modrinth]
+mod-id = "yJtKNlKW"
+version = "b2ZfopJP"

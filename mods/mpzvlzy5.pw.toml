@@ -1,0 +1,12 @@
+name = "BetterNether"
+filename = "better-nether-26.101.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MpzVLzy5/versions/BZRWwV4c/better-nether-26.101.7.jar"
+hash-format = "sha512"
+hash = "8c93922be485a5f1bc9779611fe0d1eaf97a447917504fe85ad4fe5be9942480af0147031158fa4ce6cee8223393bc3137101dd130ce5acc79fd33b0fe066ad4"
+
+[update.modrinth]
+mod-id = "MpzVLzy5"
+version = "BZRWwV4c"

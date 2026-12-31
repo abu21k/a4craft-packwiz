@@ -1,0 +1,8 @@
+name = "Fantasy"
+filename = "fantasy-0.8.0+26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://maven.nucleoid.xyz/xyz/nucleoid/fantasy/0.8.0+26.1.2/fantasy-0.8.0+26.1.2.jar"
+hash-format = "sha512"
+hash = "462ba7eed78f3c016536924f325e8a8c620baf97edd7364819f9045e05bd92d61a109aefd3e116bb395a356a42d60a9bb9370b37b37fbdd3de02c0733f5cf83c"
